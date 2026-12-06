@@ -1,0 +1,6 @@
+{
+  "width": 4,
+  "height": 3,
+  "palette": ["BLUE", "RED"],
+  "instructions": "Start with a blank canvas. First fill a blue rectangle three cells wide and three cells high from coordinate (0, 0). Next paint a red rectangle three cells wide and two cells high from coordinate (1, 1), on top of anything already painted. Finally erase the single cell at coordinate (2, 1) to the blank background."
+}
